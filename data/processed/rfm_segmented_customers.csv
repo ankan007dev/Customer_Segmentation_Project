@@ -1,0 +1,251 @@
+CustomerID,Days_Since_Last_Purchase,Total_Orders,Total_Spent,RFM_Cell_ID,Customer_Segment
+245,282,4,1753.99,132,Regular / Average Value
+157,275,5,2836.11,133,Regular / Average Value
+94,259,5,2602.51,133,Regular / Average Value
+114,255,3,974.85,122,Regular / Average Value
+63,248,3,2351.83,123,Regular / Average Value
+26,244,4,811.95,122,Regular / Average Value
+233,243,4,2638.83,133,Regular / Average Value
+164,238,3,1249.8,122,Regular / Average Value
+2,217,3,2711.97,123,Regular / Average Value
+25,215,5,2785.58,133,Regular / Average Value
+31,209,4,2889.27,133,Regular / Average Value
+229,189,4,2257.08,133,Regular / Average Value
+4,188,3,1756.65,122,Regular / Average Value
+221,183,3,2640.43,123,Regular / Average Value
+172,178,4,2374.61,133,Regular / Average Value
+80,177,3,1681.41,122,Regular / Average Value
+32,176,3,1222.36,122,Regular / Average Value
+6,170,4,2709.78,133,Regular / Average Value
+86,163,3,960.8,122,Regular / Average Value
+93,163,5,1456.17,132,Regular / Average Value
+30,156,2,518.05,121,Regular / Average Value
+213,146,1,681.93,111,Lost / Hibernating
+208,141,5,1797.82,132,Regular / Average Value
+199,140,2,1224.78,122,Regular / Average Value
+113,133,4,1687.45,122,Regular / Average Value
+66,125,5,2810.83,133,Regular / Average Value
+129,119,2,1250.57,122,Regular / Average Value
+249,116,1,1091.9,112,Lost / Hibernating
+28,111,3,1979.89,123,Regular / Average Value
+202,110,1,358.4,111,Lost / Hibernating
+3,110,1,504.56,111,Lost / Hibernating
+89,102,1,482.94,111,Lost / Hibernating
+81,101,4,1843.34,132,Regular / Average Value
+95,99,5,3870.96,134,Regular / Average Value
+145,96,1,449.32,111,Lost / Hibernating
+217,92,5,1583.27,132,Regular / Average Value
+227,91,3,1922.91,122,Regular / Average Value
+98,91,4,1593.62,122,Regular / Average Value
+38,87,4,1530.24,122,Regular / Average Value
+173,83,1,470.96,111,Lost / Hibernating
+240,82,1,655.07,111,Lost / Hibernating
+127,82,3,956.88,122,Regular / Average Value
+153,80,2,1578.48,122,Regular / Average Value
+207,78,4,2590.81,133,Regular / Average Value
+190,77,2,336.11,121,Regular / Average Value
+18,76,3,1557.34,122,Regular / Average Value
+87,75,3,1580.35,122,Regular / Average Value
+165,73,5,2922.49,133,Regular / Average Value
+155,71,1,678.36,111,Lost / Hibernating
+67,70,2,938.49,122,Regular / Average Value
+78,69,2,221.9,121,Regular / Average Value
+110,67,3,503.88,121,Regular / Average Value
+192,65,3,731.5,121,Regular / Average Value
+184,64,1,830.92,112,Lost / Hibernating
+115,63,3,845.14,122,Regular / Average Value
+59,61,3,1688.47,122,Regular / Average Value
+205,59,1,816.96,112,Lost / Hibernating
+215,58,4,2414.97,133,Regular / Average Value
+201,57,4,2194.59,133,Regular / Average Value
+106,55,1,561.43,111,Lost / Hibernating
+65,55,2,1409.43,122,Regular / Average Value
+151,54,3,2292.66,123,Regular / Average Value
+112,54,4,2211.81,133,Regular / Average Value
+163,49,2,154.38,221,Regular / Average Value
+133,42,2,1212.24,222,Regular / Average Value
+244,41,4,1476.89,222,Regular / Average Value
+139,40,7,2627.78,243,Regular / Average Value
+148,39,3,528.45,221,Regular / Average Value
+236,39,3,1726.63,222,Regular / Average Value
+116,37,3,1985.94,223,Regular / Average Value
+45,36,5,3918.18,234,Regular / Average Value
+15,35,6,3067.1,233,Regular / Average Value
+16,35,7,4130.4,244,Regular / Average Value
+196,34,4,2072.07,233,Regular / Average Value
+146,33,2,1061.87,222,Regular / Average Value
+134,31,4,2932.56,233,Regular / Average Value
+125,31,9,7897.79,244,Regular / Average Value
+166,30,1,188.07,211,Regular / Average Value
+159,30,3,630.0,221,Regular / Average Value
+242,30,6,2151.51,233,Regular / Average Value
+234,27,3,2115.83,223,Regular / Average Value
+179,26,1,533.96,211,Regular / Average Value
+119,26,4,2036.77,233,Regular / Average Value
+8,26,6,2644.96,233,Regular / Average Value
+24,25,2,976.67,222,Regular / Average Value
+34,25,2,1428.73,222,Regular / Average Value
+152,25,5,2948.65,233,Regular / Average Value
+108,24,1,286.66,211,Regular / Average Value
+204,24,7,5080.5,244,Regular / Average Value
+43,23,3,1399.97,222,Regular / Average Value
+1,22,4,2809.68,233,Regular / Average Value
+224,22,7,4353.69,244,Regular / Average Value
+83,21,4,2574.18,233,Regular / Average Value
+212,21,6,3992.16,244,Regular / Average Value
+232,20,1,221.9,211,Regular / Average Value
+167,20,1,334.04,211,Regular / Average Value
+117,20,1,625.34,211,Regular / Average Value
+5,20,6,2978.47,233,Regular / Average Value
+68,19,1,67.45,211,Regular / Average Value
+170,19,1,114.15,211,Regular / Average Value
+20,19,2,956.23,222,Regular / Average Value
+104,19,2,1076.65,222,Regular / Average Value
+216,19,5,2304.38,233,Regular / Average Value
+105,19,5,2744.37,233,Regular / Average Value
+222,19,6,4212.22,244,Regular / Average Value
+58,19,9,7110.41,244,Regular / Average Value
+220,18,1,788.62,212,Regular / Average Value
+39,18,1,1222.9,222,Regular / Average Value
+27,18,1,2136.39,223,Regular / Average Value
+120,18,3,1805.0,222,Regular / Average Value
+130,18,10,6725.06,244,Regular / Average Value
+92,17,1,22.0,211,Regular / Average Value
+178,17,1,330.54,211,Regular / Average Value
+85,17,1,522.06,211,Regular / Average Value
+150,17,1,1031.87,212,Regular / Average Value
+70,17,1,1725.72,222,Regular / Average Value
+53,16,1,62.64,211,Regular / Average Value
+52,16,1,517.66,211,Regular / Average Value
+246,16,1,728.8,211,Regular / Average Value
+231,16,3,525.98,221,Regular / Average Value
+54,16,6,2488.74,233,Regular / Average Value
+76,16,6,3239.09,234,Regular / Average Value
+218,15,1,111.45,211,Regular / Average Value
+210,15,1,289.52,211,Regular / Average Value
+175,15,1,541.59,211,Regular / Average Value
+9,15,1,656.52,211,Regular / Average Value
+61,15,1,940.35,312,Recent New Customers
+51,15,1,1258.68,322,Regular / Average Value
+189,15,3,1234.17,322,Regular / Average Value
+211,15,4,1685.5,322,Regular / Average Value
+102,15,7,2925.91,343,Loyal Customers
+162,14,1,202.35,311,Recent New Customers
+42,14,1,330.54,311,Recent New Customers
+48,14,1,579.47,311,Recent New Customers
+154,14,1,729.18,311,Recent New Customers
+235,14,3,2738.97,323,Regular / Average Value
+64,14,5,2519.29,333,Loyal Customers
+40,14,7,3355.9,344,Loyal Customers
+206,14,7,4015.13,344,Loyal Customers
+77,13,1,203.6,311,Recent New Customers
+71,13,1,615.03,311,Recent New Customers
+142,13,4,1821.68,332,Loyal Customers
+111,12,1,690.01,311,Recent New Customers
+200,12,8,6293.97,344,Loyal Customers
+109,11,1,66.0,311,Recent New Customers
+168,11,1,267.52,311,Recent New Customers
+122,11,1,411.57,311,Recent New Customers
+171,11,1,721.32,311,Recent New Customers
+169,11,6,1593.09,332,Loyal Customers
+50,11,6,3157.15,333,Loyal Customers
+131,11,7,2880.91,343,Loyal Customers
+228,10,1,62.64,311,Recent New Customers
+239,10,1,199.14,311,Recent New Customers
+21,10,1,433.62,311,Recent New Customers
+7,10,1,649.33,311,Recent New Customers
+188,10,1,1105.82,322,Regular / Average Value
+121,10,6,3539.19,334,Loyal Customers
+191,10,6,4297.74,344,Loyal Customers
+84,10,7,4413.03,344,Loyal Customers
+57,10,10,6067.2,344,Loyal Customers
+187,10,11,5738.99,344,Loyal Customers
+248,9,1,333.52,311,Recent New Customers
+107,9,1,871.4,312,Recent New Customers
+41,9,2,893.13,322,Regular / Average Value
+176,9,4,2043.45,333,Loyal Customers
+19,9,5,2667.57,333,Loyal Customers
+195,9,8,3583.79,344,Loyal Customers
+144,9,9,5007.02,344,Loyal Customers
+123,8,1,729.48,311,Recent New Customers
+91,8,3,1679.4,322,Regular / Average Value
+194,8,3,2016.71,323,Regular / Average Value
+11,8,5,4283.75,334,Loyal Customers
+226,8,6,2509.04,333,Loyal Customers
+72,7,1,723.47,311,Recent New Customers
+186,7,1,824.25,312,Recent New Customers
+90,7,8,5575.78,344,Loyal Customers
+101,7,9,4360.37,344,Loyal Customers
+177,7,9,4889.14,344,Loyal Customers
+135,7,11,4488.69,344,Loyal Customers
+36,7,12,6017.0,344,Loyal Customers
+243,6,4,2422.29,333,Loyal Customers
+219,6,4,2578.05,333,Loyal Customers
+74,6,7,3282.34,344,Loyal Customers
+182,6,7,3637.97,344,Loyal Customers
+10,6,7,4172.6,344,Loyal Customers
+82,5,1,752.28,312,Recent New Customers
+12,5,1,1093.02,322,Regular / Average Value
+247,5,5,2180.8,333,Loyal Customers
+17,5,6,1990.53,433,Loyal Customers
+23,5,7,4493.87,444,Champions
+100,5,7,5232.62,444,Champions
+62,5,12,6832.83,444,Champions
+250,5,12,7953.01,444,Champions
+44,5,12,8081.17,444,Champions
+136,4,1,114.15,411,Recent New Customers
+128,4,1,156.9,411,Recent New Customers
+56,4,1,1047.38,412,Recent New Customers
+141,4,3,1426.31,422,Regular / Average Value
+174,4,4,2381.64,433,Loyal Customers
+209,4,6,4149.54,444,Champions
+238,4,7,1937.28,442,Loyal Customers
+225,4,7,3767.19,444,Champions
+35,4,8,2940.26,443,Loyal Customers
+230,3,1,132.76,411,Recent New Customers
+60,3,1,655.07,411,Recent New Customers
+75,3,2,1464.2,422,Regular / Average Value
+214,3,4,1461.59,422,Regular / Average Value
+180,3,5,2156.6,433,Loyal Customers
+13,3,6,2791.22,433,Loyal Customers
+96,3,6,2792.63,433,Loyal Customers
+126,3,7,3183.47,443,Loyal Customers
+79,3,7,3296.08,444,Champions
+137,3,8,3758.67,444,Champions
+143,3,11,6825.71,444,Champions
+69,2,6,2320.19,433,Loyal Customers
+193,2,6,2346.03,433,Loyal Customers
+124,2,6,3227.19,434,Loyal Customers
+149,2,7,3599.52,444,Champions
+14,2,7,3637.37,444,Champions
+47,2,9,5707.33,444,Champions
+29,2,10,5054.07,444,Champions
+158,2,11,3906.94,444,Champions
+49,2,11,7286.95,444,Champions
+33,2,12,4572.68,444,Champions
+140,1,1,62.64,411,Recent New Customers
+197,1,3,648.85,421,Regular / Average Value
+237,1,4,1971.51,432,Loyal Customers
+223,1,6,4284.99,444,Champions
+185,1,7,1643.23,442,Loyal Customers
+138,1,7,3146.92,443,Loyal Customers
+55,1,9,5250.17,444,Champions
+203,1,10,3252.75,444,Champions
+156,1,11,5591.92,444,Champions
+37,0,1,347.33,411,Recent New Customers
+99,0,1,348.04,411,Recent New Customers
+198,0,1,518.85,411,Recent New Customers
+181,0,4,2799.43,433,Loyal Customers
+160,0,4,3312.29,434,Loyal Customers
+118,0,5,2451.53,433,Loyal Customers
+132,0,5,3203.36,433,Loyal Customers
+241,0,6,2221.85,433,Loyal Customers
+103,0,6,3780.98,434,Loyal Customers
+88,0,7,3511.14,444,Champions
+183,0,7,3759.49,444,Champions
+97,0,7,3843.73,444,Champions
+73,0,10,6827.2,444,Champions
+161,0,10,7653.45,444,Champions
+46,0,12,5715.74,444,Champions
+147,0,12,6045.3,444,Champions
+22,0,12,8637.59,444,Champions
